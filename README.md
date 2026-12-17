@@ -3,7 +3,7 @@
 ## Group Information
 - Group Number: 2
 - Member 1: Mairysya Pradiptah Puteri Wildan - 2606897740
-- Member 2: Muhammad Faruq Ramadhan - ?
+- Member 2: Muhammad Faruq Ramadhan - 2606730190
 - Member 3: Syarifah Alina Fatiyyah - 2606780094
 
 ## Project Description
