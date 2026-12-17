@@ -43,5 +43,5 @@ python main.py
 (https://github.com/syrfalinaa/FinalProjectStudyPlanner.git)
 
 ## Demo Video
-[Paste demo video link here]
+(https://youtu.be/4Xqn_TiRHjw)
 
