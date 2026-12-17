@@ -37,9 +37,7 @@ python main.py
 | Class 1 | `Topic` |
 | Class 2 | `StudySession` |
 | Class 3 | `StudyPlanner` |
-| Object interaction between classes | 
-
-StudyPlanner creates and manages Topic and StudySession objects.|
+| Object interaction between classes | StudyPlanner creates and manages Topic and StudySession objects.|
 
 ## Git Repository
 (https://github.com/syrfalinaa/FinalProjectStudyPlanner.git)
