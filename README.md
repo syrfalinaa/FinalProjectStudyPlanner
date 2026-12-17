@@ -1,7 +1,7 @@
 # Personal Study & Exam Revision Planner
 
 ## Group Information
-- Group Number: [Group Number]
+- Group Number: 2
 - Member 1: Mairysya Pradiptah Puteri Wildan - 2606897740
 - Member 2: Muhammad Faruq Ramadhan - ?
 - Member 3: Syarifah Alina Fatiyyah - 2606780094
@@ -42,7 +42,7 @@ python main.py
 StudyPlanner creates and manages Topic and StudySession objects.|
 
 ## Git Repository
-[Paste GitHub repository link here]
+(https://github.com/syrfalinaa/FinalProjectStudyPlanner.git)
 
 ## Demo Video
 [Paste demo video link here]
